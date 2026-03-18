@@ -51,7 +51,7 @@ class Sim {
         this.balance = balance;
     }
     addBalance (balance) {
-        if (balance > 0) {
+        if (balance < 0) {
             console.log("to add balnce give amount greater than 0"); 
             return;
         }
